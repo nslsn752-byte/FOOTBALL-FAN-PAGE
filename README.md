@@ -26,9 +26,9 @@
     حيث كان الناس لايعملون بعد ظهر يوم السبت وكانوا قادرين على تحمل نفقات حضور المباريات </p>
 
    <h2 id="gallery"> المعرض</h2>
-    <img src="https://www.okaz.com.sa/sport/international/2128892.img" alt="صورة لكأس العالم" width="350" height="400">
+    <img src="bltc32fdd2d77ed11b80.webp" alt="صورة لكأس العالم" width="350" height="400">
     <img src="football2.jfif" alt="ملعب كأس العالم 2026" width="447" height="350">
-    <img src=" img" alt="صورة تجمع لاعبي المنتخب الوطني" width="400" height="370">
+    <img src="images.jfif" alt="صورة تجمع لاعبي المنتخب الوطني" width="400" height="370">
     <img src="football.jfif" alt="شعار المنتخب " width="400" height="400">
 
    <h2 id="about"> نبذة</h2>
