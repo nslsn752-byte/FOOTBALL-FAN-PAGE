@@ -1,7 +1,7 @@
 
 [FOOTBALL FAN PAGE.HTML](https://github.com/user-attachments/files/36122627/FOOTBALL.FAN.PAGE.HTML)
 # FOOTBALL-FAN-PAGE
-تعمل كرة القدم على جمع الناس معًا
+
 <!DOCTYPE html>
 <html dir="rtl" lang="ar">
 
